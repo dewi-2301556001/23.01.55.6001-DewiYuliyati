@@ -1,0 +1,88 @@
+/* ================================================= */
+/* TEMA: Background Gambar / Warna Padat */
+/* ================================================= */
+
+/* Atur container utama agar menutupi seluruh layar */
+.main-container {
+    display: flex;
+    justify-content: center; /* Pusatkan horizontal */
+    align-items: center; /* Pusatkan vertikal */
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    
+    /* --- Pilihan Latar Belakang (Ganti sesuai selera) --- */
+    
+    /* Pilihan A: Background Gambar */
+    background: url('https://picsum.photos/1920/1080?random=1') no-repeat center center fixed;
+    background-size: cover; 
+    
+    /* Pilihan B: Background Warna Gradient (Jika tidak ingin gambar)
+    background: linear-gradient(135deg, #1f4068 0%, #162447 100%);
+    */
+}
+
+/* Overlay untuk meningkatkan keterbacaan teks */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Kecerahan 40% */
+    z-index: 1;
+}
+
+/* ================================================= */
+/* GAYA FORM LOGIN */
+/* ================================================= */
+
+.login-container {
+    /* Posisi di atas overlay */
+    z-index: 10; 
+    
+    /* Ukuran dan Pemformatan */
+    max-width: 420px;
+    width: 90%;
+    padding: 30px 40px;
+    
+    /* Latar belakang semi-transparan putih */
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    
+    /* Efek Bayangan Kunci */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    
+    /* Blur background di belakang container login (hanya browser modern) */
+    backdrop-filter: blur(5px); 
+}
+
+/* Penyesuaian Elemen Form */
+.form-label {
+    font-weight: 600;
+    color: #333;
+}
+
+.form-control {
+    border-radius: 8px;
+    border-color: #ddd;
+}
+
+/* Styling Tombol */
+.btn-primary {
+    background-color: #1f4068;
+    border-color: #1f4068;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #162447;
+    border-color: #162447;
+}
+
+/* Styling Pesan Info */
+.alert {
+    border-radius: 8px;
+}
